@@ -1,0 +1,5 @@
+backend_store:
+  uri: sqlite:///mlflow.db
+
+artifacts:
+  root: ./mlruns
